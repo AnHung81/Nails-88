@@ -3,10 +3,23 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nails 88 Lohja | Rakennekynnet, Ripsienpidennykset & Jalkahoidot</title>
-    <meta name="description" content="Nails 88 tarjoaa Lohjan parhaat rakennekynnet, ripsienpidennykset ja jalkahoidot. Varaa aika ammattitaitoiseen kauneushoitolaan Lohjan keskustassa." />
-    <meta name="keywords" content="Kynnet Lohja, Kauneushoitola Lohja, Ripsienpidennykset Lohja, Jalkahoito, Rakennekynnet, Geelikynnet, Akryylikynnet" />
-    
+    <title>Nails 88 Leppävaara | Rakennekynnet, Ripsienpidennykset & Jalkahoidot – Espoo</title>
+    <meta name="description" content="Nails 88 tarjoaa Leppävaaran parhaat rakennekynnet, ripsienpidennykset ja jalkahoidot. Ammattitaitoinen kauneushoitola Espoossa. Varaa aika: 040 181 8888." />
+    <meta name="keywords" content="Kynnet Leppävaara, Kauneushoitola Espoo, Ripsienpidennykset Leppävaara, Jalkahoito Espoo, Rakennekynnet Leppävaara, Geelikynnet Espoo, Nails 88" />
+    <link rel="canonical" href="https://nails88.fi" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nails 88 Leppävaara | Rakennekynnet & Kauneuspalvelut" />
+    <meta property="og:description" content="Ammattitaitoiset rakennekynnet, ripsienpidennykset ja jalkahoidot Leppävaarassa, Espoossa. Soita 040 181 8888." />
+    <meta property="og:url" content="https://nails88.fi" />
+    <meta property="og:type" content="business.business" />
+    <meta property="og:locale" content="fi_FI" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nails 88 Leppävaara" />
+    <meta name="twitter:description" content="Leppävaaran paras kauneushoitola – rakennekynnet, ripset, jalkahoidot." />
+
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -14,30 +27,37 @@
         theme: {
           extend: {
             colors: {
-              primary: '#d4afb9', // Dusty Rose
-              secondary: '#9cadce', // Soft Blue Grey
-              accent: '#d1cfe2', // Pale Purple
-              dark: '#2f3e46', // Charcoal
-              light: '#fdf2f8', // Very light pink/white
+              primary: '#d4afb9',
+              secondary: '#9cadce',
+              accent: '#d1cfe2',
+              dark: '#2f3e46',
+              light: '#fdf2f8',
             },
             fontFamily: {
               serif: ['"Playfair Display"', 'serif'],
               sans: ['"Lato"', 'sans-serif'],
             },
+            keyframes: {
+              'slide-up': {
+                '0%': { transform: 'translateY(100%)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              }
+            },
+            animation: {
+              'slide-up': 'slide-up 0.4s ease-out forwards',
+            }
           },
         },
       }
     </script>
-    
+
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    
+
     <style>
-      html {
-        scroll-padding-top: 80px; /* Offset for fixed navbar */
-      }
+      html { scroll-padding-top: 80px; }
     </style>
 
   <script type="importmap">

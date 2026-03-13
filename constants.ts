@@ -1,13 +1,16 @@
-import { BusinessInfo, FAQItem, ServiceCategory } from './types';
+import { BusinessInfo, FAQItem, ServiceCategory, Testimonial } from './types';
 
 export const BUSINESS_INFO: BusinessInfo = {
   name: "Nails 88",
-  address: "Laurinkatu 48",
-  postalCode: "08100",
-  city: "Lohja",
+  address: "Säterinrinne 8 B 25",
+  postalCode: "02600",
+  city: "Leppävaara, Espoo",
   phone: "040 181 8888",
-  mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1983.633454378128!2d24.06847831608636!3d60.24942998199201!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x468df1d69614c775%3A0x6e3c66286395568!2sNails%2088!5e0!3m2!1sen!2sfi!4v1684321234567!5m2!1sen!2sfi",
-  bookingUrl: "tel:0401818888" // Direct call to action for this example
+  email: "info@nails88.fi",
+  instagramUrl: "https://www.instagram.com/nails88leppavaara/",
+  facebookUrl: "https://www.facebook.com/nails88leppavaara/",
+  mapEmbedUrl: "https://maps.google.com/maps?q=S%C3%A4terinrinne+8,+02600+Espoo,+Finland&output=embed",
+  bookingUrl: "tel:0401818888"
 };
 
 export const SERVICES: ServiceCategory[] = [
@@ -22,7 +25,7 @@ export const SERVICES: ServiceCategory[] = [
       { name: "Huolto (Luonnollinen / Yksi väri)", price: "65 €" },
       { name: "Huolto (Ranskalainen / Babyboomer)", price: "70 €" },
       { name: "Huolto (Erikoispitkät)", price: "alk. 75 €" },
-      { name: "Kynsien poisto", price: "35 €" },
+      { name: "Kynsien poisto", price: "35 €" }
     ]
   },
   {
@@ -36,7 +39,7 @@ export const SERVICES: ServiceCategory[] = [
       { name: "Volyymiripset - Huolto", price: "69 €" },
       { name: "Megavolyymit - Uudet", price: "99 €" },
       { name: "Megavolyymit - Huolto", price: "79 €" },
-      { name: "Ripsien poisto", price: "25 €" },
+      { name: "Ripsien poisto", price: "25 €" }
     ]
   },
   {
@@ -48,7 +51,7 @@ export const SERVICES: ServiceCategory[] = [
       { name: "Geelilakkaus (Kädet) - Ranskalainen", price: "50 €" },
       { name: "Geelilakkaus (Kädet) - Huolto", price: "50 €" },
       { name: "Geelilakkaus (Varpaat)", price: "55 €" },
-      { name: "Geelilakkaus (Varpaat) - Huolto", price: "60 €" },
+      { name: "Geelilakkaus (Varpaat) - Huolto", price: "60 €" }
     ]
   },
   {
@@ -58,7 +61,7 @@ export const SERVICES: ServiceCategory[] = [
     items: [
       { name: "Perusmanikyyri (siistiminen + lakkaus)", price: "35 €" },
       { name: "SPA Jalkahoito (kylpy, kovettumat, hieronta)", price: "59 €" },
-      { name: "SPA Jalkahoito + Geelilakkaus", price: "79 €" },
+      { name: "SPA Jalkahoito + Geelilakkaus", price: "79 €" }
     ]
   },
   {
@@ -69,18 +72,18 @@ export const SERVICES: ServiceCategory[] = [
       { name: "Yhden kynnen korjaus", price: "10 €" },
       { name: "Koristelut (2 kynttä)", price: "5 €" },
       { name: "Timantit / Erikoiskoristelut", price: "alk. 5 €" },
-      { name: "Geelilakan poisto", price: "20 €" },
+      { name: "Geelilakan poisto", price: "20 €" }
     ]
   }
 ];
 
 export const FAQS: FAQItem[] = [
   {
-    question: "Mitä palveluita Nails 88 Lohja tarjoaa?",
-    answer: "Nails 88 on täyden palvelun kauneushoitola Lohjalla. Erikoisosaamiseemme kuuluvat rakennekynnet (akryyli ja geeli), ripsienpidennykset (klassinen ja volyymi), geelilakkaukset sekä hemmottelevat jalkahoidot ja manikyyrit."
+    question: "Mitä palveluita Nails 88 Leppävaarassa tarjoaa?",
+    answer: "Nails 88 on täyden palvelun kauneushoitola Leppävaarassa, Espoossa. Erikoisosaamiseemme kuuluvat rakennekynnet (akryyli ja geeli), ripsienpidennykset (klassinen ja volyymi), geelilakkaukset sekä hemmottelevat jalkahoidot ja manikyyrit."
   },
   {
-    question: "Paljonko ripsienpidennykset maksavat Lohjalla?",
+    question: "Paljonko ripsienpidennykset maksavat Leppävaarassa?",
     answer: "Meillä klassiset ripsienpidennykset (uudet) maksavat 69€ ja volyymiripset 89€. Huollot ovat edullisempia. Katso tarkka hinnastomme sivun yläosasta."
   },
   {
@@ -89,10 +92,48 @@ export const FAQS: FAQItem[] = [
   },
   {
     question: "Missä Nails 88 sijaitsee?",
-    answer: "Sijaitsemme aivan Lohjan keskustassa osoitteessa Laurinkatu 48, 08100 Lohja. Liikkeeseemme on helppo tulla ja lähistöllä on runsaasti pysäköintitilaa."
+    answer: "Sijaitsemme Leppävaarassa, Espoossa osoitteessa Säterinrinne 8 B 25, 02600 Espoo. Liikkeeseemme pääsee helposti julkisilla kulkuvälineillä — Leppävaaran juna-asema on lähellä."
   },
   {
     question: "Miten voin varata ajan?",
-    answer: "Voit varata ajan helpoiten soittamalla numeroon 040 181 8888. Tervetuloa kaunistautumaan!"
+    answer: "Voit varata ajan helpoiten soittamalla numeroon 040 181 8888 tai lähettämällä viestin lomakkeella sivun alaosassa. Tervetuloa kaunistautumaan!"
+  }
+];
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    name: "Emilia K.",
+    service: "Rakennekynnet",
+    rating: 5,
+    text: "Olen käynyt Nails 88:ssa nyt yli vuoden. Rakennekynnet ovat aina täydelliset ja kestävät hyvin. Mahtava ammattitaito ja todella mukava palvelu!",
+    date: "Maaliskuu 2026"
+  },
+  {
+    name: "Sofia L.",
+    service: "Volyymiripset",
+    rating: 5,
+    text: "Ripsienpidennykset ovat aivan ihastuttavat! Kestivät hyvässä kunnossa yli neljä viikkoa. Leppävaaran paras kauneushoitola ehdottomasti.",
+    date: "Helmikuu 2026"
+  },
+  {
+    name: "Niina M.",
+    service: "SPA Jalkahoito",
+    rating: 5,
+    text: "SPA-jalkahoito oli täydellinen rentoutumiskokemus. Kädet ja jalat ovat pehmeät ja hoidetut. Suosittelen lämpimästi kaikille!",
+    date: "Tammikuu 2026"
+  },
+  {
+    name: "Anna-Kaisa P.",
+    service: "Geelilakkaus",
+    rating: 5,
+    text: "Geelilakkaus kesti kolme viikkoa ilman lohkeamisia. Värivalikoima on laaja ja henkilökunta auttoi valitsemaan täydellisen sävyn. Tulen takaisin!",
+    date: "Maaliskuu 2026"
+  },
+  {
+    name: "Laura H.",
+    service: "Babyboomer-kynnet",
+    rating: 5,
+    text: "Babyboomer-rakennekynnet ovat kauniimmat kuin koskaan kuvittelin! Tarkkuus ja laatu ovat huippuluokkaa. Erittäin ammattitaitoinen tekijä.",
+    date: "Helmikuu 2026"
   }
 ];

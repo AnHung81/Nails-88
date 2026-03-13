@@ -1,19 +1,27 @@
 export interface PriceItem {
   name: string;
   price: string;
-  description?: string; // Optional description for SEO context
+  description?: string;
 }
 
 export interface ServiceCategory {
   id: string;
   title: string;
-  description: string; // SEO rich description
+  description: string;
   items: PriceItem[];
 }
 
 export interface FAQItem {
   question: string;
   answer: string;
+}
+
+export interface Testimonial {
+  name: string;
+  service: string;
+  rating: number;
+  text: string;
+  date?: string;
 }
 
 export interface BusinessInfo {
@@ -23,6 +31,8 @@ export interface BusinessInfo {
   city: string;
   phone: string;
   email?: string;
+  instagramUrl?: string;
+  facebookUrl?: string;
   mapEmbedUrl: string;
-  bookingUrl: string; // Placeholder for actual booking system
+  bookingUrl: string;
 }
