@@ -1,0 +1,22 @@
+{
+  "name": "nails88-facebook-leads-automation",
+  "version": "1.0.0",
+  "description": "Facebook Leads Automation for Nails 88 — qualifies leads, books Google Calendar appointments, sends Gmail + WhatsApp confirmations",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "googleapis": "^140.0.0",
+    "lowdb": "^7.0.1",
+    "nodemailer": "^6.9.14"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
