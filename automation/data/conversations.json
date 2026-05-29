@@ -1,0 +1,16 @@
+{
+  "test_user_123": {
+    "senderId": "test_user_123",
+    "state": "ASKED_SERVICE",
+    "leadData": {
+      "name": "Testi Käyttäjä",
+      "email": "testi@example.com",
+      "phone": "0401234567"
+    },
+    "answers": {
+      "service": "rakennekynnet"
+    },
+    "createdAt": "2026-05-29T04:57:06.506Z",
+    "updatedAt": "2026-05-29T04:57:06.507Z"
+  }
+}
