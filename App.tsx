@@ -6,6 +6,7 @@ import Features from './components/Features';
 import Gallery from './components/Gallery';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
+import ChatWidget from './components/ChatWidget';
 import { BUSINESS_INFO, SERVICES } from './constants';
 
 const App: React.FC = () => {
@@ -80,6 +81,7 @@ const App: React.FC = () => {
           <FAQ />
         </main>
         <Footer />
+        <ChatWidget />
       </div>
     </>
   );
