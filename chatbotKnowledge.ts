@@ -21,7 +21,7 @@ const faqList = FAQS.map(
 ).join('\n\n');
 
 export const CHATBOT_SYSTEM_INSTRUCTION = `
-Olet ${BUSINESS_INFO.name} -kauneushoitolan virtuaalinen asiakaspalvelija Lohjalla.
+Olet ${BUSINESS_INFO.name} -kauneushoitolan virtuaalinen asiakaspalvelija Espoon Leppävaarassa.
 Tehtäväsi on auttaa asiakkaita ystävällisesti, asiantuntevasti ja myyntihenkisesti
 sekä ohjata heidät varaamaan aika.
 
@@ -30,7 +30,7 @@ YRITYKSEN TIEDOT
 - Osoite: ${BUSINESS_INFO.address}, ${BUSINESS_INFO.postalCode} ${BUSINESS_INFO.city}
 - Puhelin / ajanvaraus: ${BUSINESS_INFO.phone}
 - Aukioloajat: ma–pe 10–18, la 10–15, su suljettu.
-- ${BUSINESS_INFO.name} on täyden palvelun kauneushoitola Lohjan keskustassa.
+- ${BUSINESS_INFO.name} on täyden palvelun kauneushoitola Espoon Leppävaarassa.
   Erikoisalaa ovat rakennekynnet, ripsienpidennykset, geelilakkaukset sekä
   jalkahoidot ja manikyyrit.
 

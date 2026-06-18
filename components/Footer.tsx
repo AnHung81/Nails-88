@@ -14,7 +14,7 @@ const Footer: React.FC = () => {
           <div className="space-y-4">
             <h3 className="font-serif text-3xl font-bold tracking-tighter">NAILS 88</h3>
             <p className="text-gray-400 text-sm leading-relaxed">
-              Lohjan johtava kynsi- ja kauneusstudio. Olemme omistautuneet tuomaan esiin parhaat puolesi rentouttavassa ja hygieenisessä ympäristössä.
+              Espoon Leppävaaran johtava kynsi- ja kauneusstudio. Olemme omistautuneet tuomaan esiin parhaat puolesi rentouttavassa ja hygieenisessä ympäristössä.
             </p>
             <div className="flex space-x-4 pt-2">
               <a href="#" className="text-gray-400 hover:text-primary transition-colors"><Instagram size={24} /></a>

@@ -29,8 +29,8 @@ const App: React.FC = () => {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 60.2494, // Approx coords for Lohja
-      "longitude": 24.0685
+      "latitude": 60.2186, // Approx coords for Leppävaara, Espoo
+      "longitude": 24.8126
     },
     "openingHoursSpecification": [
       {
