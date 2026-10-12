@@ -29,6 +29,10 @@ Lumino AI Business System on kokonainen "myyntivalmis" paketti: brändi, palvelu
 | [12-promptikirjasto.md](12-promptikirjasto.md) | Valmiit promptit sisällön ja palveluiden tuottamiseen. |
 | [13-chatbot-tietopankki.md](13-chatbot-tietopankki.md) | Chatbotin tietopankki — **asiakaskohtaisesti räätälöity**. |
 | [14-voice-ai-skripti.md](14-voice-ai-skripti.md) | Voice AI -ajanvarauksen puheskripti — **asiakaskohtaisesti räätälöity**. |
+| [15-some-manager-tiimi.md](15-some-manager-tiimi.md) | Social Media Manager Team: yleiskuva, AI-agenttien roolit, putkilinja, ihmisen hyväksyntä ja lakihuomiot. |
+| [16-agenttien-promptit.md](16-agenttien-promptit.md) | Valmiit järjestelmäpromptit kaikille 8 agentille, tehtäväkortti ja siirtoformaatit. |
+| [17-tyonkulku-ja-laatu.md](17-tyonkulku-ja-laatu.md) | Työnkulku, sisältökalenteri, pilarit, laadun tarkistuslista, SLA, KPI:t, onboarding-kysely ja vikatilanteet. |
+| [18-some-manager-palvelupaketti.md](18-some-manager-palvelupaketti.md) | Social Media Manager -paketit (Start / Growth / Full Team), sopimusehdot, myyntiteksti ja katelaskelma. |
 
 > **Huom:** Tiedostot **13-chatbot-tietopankki.md** ja **14-voice-ai-skripti.md** räätälöidään aina asiakaskohtaisesti. Tässä repossa esimerkkiasiakkaana on **Nails 88**.
 
@@ -52,6 +56,7 @@ Tienaat sekä **kertaluonteisista käyttöönotoista** että **toistuvasta kuuka
 - **AI-sisältöpalvelu** — 299 €/kk
 - **Ravintolan AI-markkinointipaketti** — 390 €/kk
 - **Verkkosivut + chatbot + automaatio** — 1 990–3 500 €
+- **Social Media Manager Team** (AI Manager + 7 erikoisagenttia, ihminen hyväksyy) — Start 490 €/kk · Growth 790 €/kk · Full Team 1 290 €/kk (+ käyttöönotto 290 €, poistuu 6 kk sitoutumisella; alv 0 %)
 
 Kertamyynnit tuovat nopean kassavirran, kuukausipalvelut rakentavat ennustettavan, kasvavan tulovirran. Tarkemmat luvut: [03-hinnasto.md](03-hinnasto.md) ja [04-liiketoimintamalli.md](04-liiketoimintamalli.md).
 
@@ -73,5 +78,9 @@ lumino/
 ├── 11-digituotteet.md                # Digituotteet
 ├── 12-promptikirjasto.md             # Promptikirjasto
 ├── 13-chatbot-tietopankki.md         # Chatbotin tietopankki (asiakaskohtainen)
-└── 14-voice-ai-skripti.md            # Voice AI -skripti (asiakaskohtainen)
+├── 14-voice-ai-skripti.md            # Voice AI -skripti (asiakaskohtainen)
+├── 15-some-manager-tiimi.md          # Some Manager Team: yleiskuva ja arkkitehtuuri
+├── 16-agenttien-promptit.md          # Agenttien järjestelmäpromptit
+├── 17-tyonkulku-ja-laatu.md          # Työnkulku, laatu, KPI:t
+└── 18-some-manager-palvelupaketti.md # Some Manager -palvelupaketti
 ```
