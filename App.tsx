@@ -6,6 +6,7 @@ import Features from './components/Features';
 import Gallery from './components/Gallery';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
+import ChatWidget from './components/ChatWidget';
 import { BUSINESS_INFO, SERVICES } from './constants';
 
 const App: React.FC = () => {
@@ -28,8 +29,8 @@ const App: React.FC = () => {
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": 60.2494, // Approx coords for Lohja
-      "longitude": 24.0685
+      "latitude": 60.2186, // Approx coords for Leppävaara, Espoo
+      "longitude": 24.8126
     },
     "openingHoursSpecification": [
       {
@@ -80,6 +81,7 @@ const App: React.FC = () => {
           <FAQ />
         </main>
         <Footer />
+        <ChatWidget />
       </div>
     </>
   );

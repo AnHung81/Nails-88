@@ -1,12 +1,12 @@
 # Nails 88 — Full Website Build Plan
-**Site:** nails88.fi | **Studio:** Laurinkatu 48, 08100 Lohja, Finland
+**Site:** nails88.fi | **Studio:** Säterinrinne 8 B 25, 02600 Espoo, Finland
 **Stack:** React 19 · TypeScript · Tailwind CSS · Vite
 
 ---
 
 ## 1. Project Overview
 
-A professional, SEO-optimised single-page website for **Nails 88**, a nail & beauty studio in central Lohja, Finland. The site must:
+A professional, SEO-optimised single-page website for **Nails 88**, a nail & beauty studio in Leppävaara, Espoo, Finland. The site must:
 
 - Convert local search traffic into phone calls / bookings
 - Present services and pricing clearly in Finnish
@@ -213,8 +213,8 @@ ja kestävät hyvin. Mahtava ammattitaito!" — Emilia K., Rakennekynnet
 Update `index.html`:
 ```html
 <!-- Open Graph (Facebook / WhatsApp previews) -->
-<meta property="og:title" content="Nails 88 Lohja | Rakennekynnet & Kauneuspalvelut" />
-<meta property="og:description" content="Ammattitaitoiset rakennekynnet, ripsienpidennykset ja jalkahoidot Lohjan keskustassa." />
+<meta property="og:title" content="Nails 88 Espoo | Rakennekynnet & Kauneuspalvelut" />
+<meta property="og:description" content="Ammattitaitoiset rakennekynnet, ripsienpidennykset ja jalkahoidot Espoon Leppävaarassa." />
 <meta property="og:image" content="https://nails88.fi/og-image.jpg" />
 <meta property="og:url" content="https://nails88.fi" />
 <meta property="og:type" content="business.business" />
@@ -268,7 +268,7 @@ Long-tail: `parhaat rakennekynnet lohja`, `nails 88 lohja`, `kynsihoitola laurin
 #### 5A. Privacy Policy (Tietosuojaseloste)
 **Route:** `/tietosuoja`
 **Required content:**
-- Data controller: Nails 88, Laurinkatu 48, 08100 Lohja
+- Data controller: Nails 88, Säterinrinne 8 B 25, 02600 Espoo
 - What data is collected (contact form, cookies, analytics)
 - Purpose of processing
 - Data retention period
@@ -322,7 +322,7 @@ Long-tail: `parhaat rakennekynnet lohja`, `nails 88 lohja`, `kynsihoitola laurin
 
 1. **Google Analytics 4** — Add GA4 tag to `index.html` (only after cookie consent)
 2. **Google Search Console** — Submit sitemap, verify site ownership
-3. **Google Business Profile** — Claim/update listing for `Nails 88, Lohja` (critical for local SEO)
+3. **Google Business Profile** — Claim/update listing for `Nails 88, Espoo` (critical for local SEO)
 4. **Meta Pixel** — Optional, for Facebook/Instagram ad tracking
 
 ---
@@ -369,9 +369,9 @@ Week 5:  Phase 8 — Final QA, accessibility audit, Lighthouse, deploy
 ```typescript
 // constants.ts — BUSINESS_INFO
 name:       "Nails 88"
-address:    "Laurinkatu 48"
-postalCode: "08100"
-city:       "Lohja"
+address:    "Säterinrinne 8 B 25"
+postalCode: "02600"
+city:       "Espoo"
 phone:      "040 181 8888"
 website:    "https://nails88.fi"
 
@@ -380,9 +380,9 @@ Mon–Fri: 10:00–18:00
 Sat:     10:00–15:00
 Sun:     Closed
 
-// Schema.org coordinates (Lohja centre)
-latitude:   60.2494
-longitude:  24.0685
+// Schema.org coordinates (Leppävaara, Espoo)
+latitude:   60.2186
+longitude:  24.8126
 ```
 
 ---

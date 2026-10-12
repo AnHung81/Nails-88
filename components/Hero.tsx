@@ -19,14 +19,14 @@ const Hero: React.FC = () => {
       <div className="relative z-10 h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col justify-center">
         <div className="max-w-2xl animate-fade-in-up">
           <span className="inline-block py-1 px-3 rounded bg-white/20 backdrop-blur-sm text-white text-xs font-bold tracking-widest uppercase mb-4 border border-white/30">
-            Lohjan Keskusta
+            Espoo · Leppävaara
           </span>
           <h1 className="font-serif text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
             Kauneutta <br/>
             <span className="text-primary italic">Sormenpäihin</span>
           </h1>
           <p className="text-lg md:text-xl text-gray-200 mb-8 font-light leading-relaxed">
-            Etsitkö parasta kynsi- ja kauneuspalvelua Lohjan sydämessä? 
+            Etsitkö parasta kynsi- ja kauneuspalvelua Espoon Leppävaarassa?
             Nails 88 tarjoaa ammattitaitoiset rakennekynnet, ripsienpidennykset ja rentouttavat jalkahoidot.
           </p>
           
